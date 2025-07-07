@@ -11,6 +11,6 @@ v3.0.0
 
 Future
 * Docker Information with some additional UI components for Docker 
-** Show any errors or warns
+    * Show any errors or warns
 * More robust handling of devices and which driver is being used 
  
