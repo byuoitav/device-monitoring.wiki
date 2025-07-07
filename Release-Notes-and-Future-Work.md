@@ -4,6 +4,9 @@ v2.0.0
 * Health endpoints
 * Zabbix Endpoints
 
+v2.1.0
+* Bug fix 1 - weird issue with dashboard
+
 v3.0.0
 * UI Rewrite
 * Remove Shipwright dependencies - rewriting the action manager to include only the needed pieces
